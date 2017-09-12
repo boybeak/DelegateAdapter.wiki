@@ -46,6 +46,7 @@ public class UserDelegate extends AnnotationDelegate<User, UserHolder> {
 }
 ```
 But anyway, you need define a layout and UserHolder class first.
+
 layout_user.xml
 ```
 <?xml version="1.0" encoding="utf-8"?>
@@ -102,4 +103,4 @@ public class UserHolder extends AbsViewHolder<UserDelegate> {
 }
 ```
 #### In summary
-The Delegate tell DelegateAdapter which layout should use and which ViewHolder should bind.There no need to care about **getItemType** method any more.
+The Delegate tell DelegateAdapter which layout should use and which ViewHolder should bind.There no need to care about **getItemType** method any more. You can just add other types of data directly and ignore the **getItemType** method.
