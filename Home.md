@@ -1,3 +1,4 @@
 Welcome to the DelegateAdapter wiki!
 
-**RecyclerView-Adapter** structure may be the most commonly used structure in Android develop works.
+The **RecyclerView-Adapter** structure may be the most commonly used structure in Android develop works. In usual way, you must custom your own Adapter class many times. Sometimes this work is so boring and may drive you crazy. To solve this problem, I build a library and share to you.
+With this library, there is no need to define your own Adapter class in most conditions. What you need to do is just new [DelegateAdapter](https://github.com/boybeak/DelegateAdapter/blob/master/adapter/src/main/java/com/github/boybeak/adapter/DelegateAdapter.java) instance and set it to RecyclerView
