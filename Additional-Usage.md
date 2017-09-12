@@ -1,1 +1,0 @@
-There are many magic functions in DelegateAdapter. Here are some most important functions for you.
