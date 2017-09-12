@@ -1,0 +1,1 @@
+DelegateAdapter has many powerful functions.
