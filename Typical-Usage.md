@@ -101,3 +101,5 @@ public class UserHolder extends AbsViewHolder<UserDelegate> {
     }
 }
 ```
+#### In summary
+The Delegate tell DelegateAdapter which layout should use and which ViewHolder should bind.There no need to care about **getItemType** method any more.
