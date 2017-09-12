@@ -1,3 +1,5 @@
+In this section, I will show you how to build a user card item like this:
+![](https://github.com/boybeak/DelegateAdapter/blob/master/picture/jobs.jpg)
 As usual, you must new a DelegateAdapter before using it.
 If you already have a RecyclerView called **recyclerView**
 ```
@@ -99,4 +101,3 @@ public class UserHolder extends AbsViewHolder<UserDelegate> {
     }
 }
 ```
-Then run the code and the screen shows:
