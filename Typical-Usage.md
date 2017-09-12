@@ -102,5 +102,15 @@ public class UserHolder extends AbsViewHolder<UserDelegate> {
     }
 }
 ```
+As you already have UserDelegate and UserHolder, you can add data now.
+```
+User user = new User();
+        user.id = 0;
+        user.name = "Steve Jobs";
+        user.profile = "http://www.deyoungmedia.com/wp-content/uploads/2014/07/steve-jobs-morreu-brasil-153927.jpg";
+        user.bio = "Stay Hungry. Stay Foolish";
+        mAdapter.add(new UserDelegate(user));
+```
+
 #### In summary
 The Delegate tell DelegateAdapter which layout should use and which ViewHolder should bind.There no need to care about **getItemType** method any more. You can just add other types of data directly and ignore the **getItemType** method.
